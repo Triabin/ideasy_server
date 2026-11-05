@@ -61,7 +61,11 @@ public class ApiLogAspect {
         CompletableFuture.runAsync(() -> {
             try {
                 String response = JSON.toJSONString(result, JSONWriter.Feature.PrettyFormat, JSONWriter.Feature.WriteNulls);
-                logger.info("【响应】traceId={} | cost={}ms | result={}", traceId, costTime, response);
+                logger.info("【响应】traceId={} | cost={}ms | result={}", traceId, costTime, response
+                        .replace("\t", "")
+                        .replace(" ", "")
+                        .replace("\n", " ")
+                        .replace("\r", " "));
             } catch (Exception e) {
                 logger.error("响应结果序列化异常", e);
             }

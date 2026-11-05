@@ -18,7 +18,7 @@
             <!-- 2.1.1 配置日志输出格式和颜色 -->
             <PatternLayout
                     charset="UTF-8"
-                    pattern="%style{%d{ISO8601}}{bright,green} %highlight{%-5level} [%style{%t}{bright,blue}] %style{%C{}}{bright,yellow}: %msg%n%style{%throwable}{red}"
+                    pattern="%style{%d{ISO8601}}{bright,green} %highlight{%-5level} [%style{%15.15t}{bright,blue}] %style{%c{}#%L}{bright,yellow}{cyan}: %msg%n%style{%throwable}{red}"
                     disableAnsi="false"
                     noConsoleNoAnsi="false"/>
         </Console>
@@ -29,7 +29,7 @@
                      filePattern="${LOG_HOME}/$${date:yyyy-MM}/all-%d{yyyy-MM-dd}-%i.log.gz">
             <!--设置日志格式-->
             <PatternLayout charset="UTF-8">
-                <pattern>%d %p %C{} [%t] %m%n</pattern>
+                <pattern>%d %p %c{} [%t] %m%n</pattern>
             </PatternLayout>
             <Policies>
                 <!-- 设置日志文件切分参数 -->
@@ -53,7 +53,7 @@
             </Filters>
             <!--设置日志格式-->
             <PatternLayout charset="UTF-8">
-                <pattern>%d %p %C{} [%t] %m%n</pattern>
+                <pattern>%d %p %c{} [%t] %m%n</pattern>
             </PatternLayout>
             <Policies>
                 <!-- 设置日志文件切分参数 -->
@@ -77,7 +77,7 @@
             </Filters>
             <!--设置日志格式-->
             <PatternLayout charset="UTF-8">
-                <pattern>%d %p %C{} [%t] %m%n</pattern>
+                <pattern>%d %p %c{} [%t] %m%n</pattern>
             </PatternLayout>
             <Policies>
                 <!-- 设置日志文件切分参数 -->
@@ -101,7 +101,7 @@
             </Filters>
             <!--设置日志格式-->
             <PatternLayout charset="UTF-8">
-                <pattern>%d %p %C{} [%t] %m%n</pattern>
+                <pattern>%d %p %c{} [%t] %m%n</pattern>
             </PatternLayout>
             <Policies>
                 <!-- 设置日志文件切分参数 -->
@@ -121,7 +121,7 @@
                      filePattern="${LOG_HOME}/$${date:yyyy-MM}/error-%d{yyyy-MM-dd}-%i.log.gz">
             <!--设置日志格式-->
             <PatternLayout charset="UTF-8">
-                <pattern>%d %p %C{} [%t] %m%n</pattern>
+                <pattern>%d %p %c{} [%t] %m%n</pattern>
             </PatternLayout>
             <Policies>
                 <!-- 设置日志文件切分参数 -->

@@ -147,6 +147,17 @@ public class MyFileUtils {
     }
 
     /**
+     * 方法描述：解压zip压缩包到压缩包同名文件夹
+     *
+     * @param zipFile {@link File} 压缩包文件
+     * @throws IOException 文件操作异常
+     */
+    public static void unzip(File zipFile) throws IOException {
+        String destDir = zipFile.getName().substring(0, zipFile.getName().lastIndexOf("."));
+        unzip(zipFile, new File(zipFile.getParent(), destDir));
+    }
+
+    /**
      * 方法描述：解压zip压缩包到指定路径
      *
      * @param zipFile {@link File} 压缩包文件
