@@ -20,6 +20,9 @@ src/test/
 *.iml
 *.ipr
 
+### OpenIDEA ###
+.openidea
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
